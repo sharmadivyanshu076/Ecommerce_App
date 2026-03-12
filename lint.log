@@ -1,0 +1,65 @@
+
+> ECommerceApp@0.0.1 lint
+> eslint .
+
+
+/Users/apple/Desktop/RNAssignmentNew/src/navigation/MainTabNavigator.tsx
+  40:45  warning  'react/no-unstable-nested-components' rule is disabled but never reported  eslint-comments/no-unused-disable
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/auth/LoginScreen.tsx
+  8:11  error  'isDarkMode' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/auth/SignupScreen.tsx
+   8:11  error    'isDarkMode' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  34:77  warning  Inline style: { paddingBottom: 40 }              react-native/no-inline-styles
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/checkout/CheckoutConfirmationScreen.tsx
+  7:11  error  'isDarkMode' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/checkout/CheckoutPaymentScreen.tsx
+   7:11  error    'isDarkMode' is assigned a value but never used                           @typescript-eslint/no-unused-vars
+  22:30  warning  Inline style: { width: 40 }                                               react-native/no-inline-styles
+  82:60  warning  Inline style: { color: '#0079C1' }                                        react-native/no-inline-styles
+  85:60  warning  Inline style: { color: '#1A1F71' }                                        react-native/no-inline-styles
+  89:60  warning  Inline style: { backgroundColor: '#EB001B', marginRight: -6, zIndex: 1 }  react-native/no-inline-styles
+  90:60  warning  Inline style: { backgroundColor: '#F79E1B' }                              react-native/no-inline-styles
+  94:60  warning  Inline style: { color: '#00AAEE', fontSize: 10 }                          react-native/no-inline-styles
+  97:60  warning  Inline style: { color: '#277AC0' }                                        react-native/no-inline-styles
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/checkout/CheckoutShippingScreen.tsx
+   7:11  error    'isDarkMode' is assigned a value but never used              @typescript-eslint/no-unused-vars
+  37:55  warning  Inline style: { color: "hasError ? '#FF6B6B' : '#5A9C86'" }  react-native/no-inline-styles
+  68:30  warning  Inline style: { width: 40 }                                  react-native/no-inline-styles
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/main/CartScreen.tsx
+   9:11  error    'isDarkMode' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  48:30  warning  Inline style: { width: 40 }                      react-native/no-inline-styles
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/main/HomeScreen.tsx
+   24:11  error    'isDarkMode' is assigned a value but never used                         @typescript-eslint/no-unused-vars
+   52:61  warning  Inline style: { marginRight: 25 }                                       react-native/no-inline-styles
+  112:76  warning  Inline style: { marginVertical: 20 }                                    react-native/no-inline-styles
+  117:48  warning  Inline style: { paddingHorizontal: 20 }                                 react-native/no-inline-styles
+  161:76  warning  Inline style: { marginVertical: 20 }                                    react-native/no-inline-styles
+  166:48  warning  Inline style: { paddingHorizontal: 20 }                                 react-native/no-inline-styles
+  194:30  warning  Inline style: { marginBottom: 40 }                                      react-native/no-inline-styles
+  220:70  warning  Inline style: { width: 140, height: 140, borderRadius: 70, right: 10 }  react-native/no-inline-styles
+
+/Users/apple/Desktop/RNAssignmentNew/src/screens/main/ProductDetailsScreen.tsx
+   11:11   error    'isDarkMode' is assigned a value but never used                   @typescript-eslint/no-unused-vars
+   71:53   warning  Inline style: { justifyContent: 'center', alignItems: 'center' }  react-native/no-inline-styles
+   81:85   warning  Inline style: { paddingBottom: 100 }                              react-native/no-inline-styles
+  136:99   warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+  191:67   warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+  214:67   warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+  224:107  warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+  252:69   warning  Inline style: { marginLeft: 6 }                                   react-native/no-inline-styles
+  262:50   warning  Inline style: { flexDirection: 'row', marginTop: 4 }              react-native/no-inline-styles
+  263:113  warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+  278:50   warning  Inline style: { flexDirection: 'row', marginTop: 4 }              react-native/no-inline-styles
+  279:113  warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+  294:67   warning  Inline style: { marginRight: 2 }                                  react-native/no-inline-styles
+
+✖ 39 problems (8 errors, 31 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
